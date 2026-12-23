@@ -6,4 +6,4 @@ It is not offered to the public.
 
 [Privacy policy](privacy.html)
 
-Contact: ejirgees@gmail.com
+Contact: 

@@ -6,4 +6,4 @@ It is not offered to the public.
 
 [Privacy policy](privacy.html)
 
-Contact: 
+Contact: john.ge1324@gmail.com
